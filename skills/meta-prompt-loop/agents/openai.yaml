@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Prompt Loop"
+  short_description: "Turn rough requests into prompts with testable outcomes"
+  default_prompt: "Use $meta-prompt-loop to turn my request into a scoped prompt with checks. Return the prompt only."
